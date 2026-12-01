@@ -1,5 +1,575 @@
-- repo: apertis_v2026
-  subrepo: v2026/target
+- repo: pclinuxos
+  srcname: jansson
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1pclos2021
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  categories:
+    - System/Libraries
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: jansson
+  binname: jansson
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  maintainers:
+    - maxcrees@me.com
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: jansson
+  binname: jansson-dbg
+  visiblename: jansson-dbg
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data (debug symbols)
+  maintainers:
+    - maxcrees@me.com
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: adelie_current
+  subrepo: user
+  srcname: jansson
+  binname: jansson-dev
+  visiblename: jansson-dev
+  version: 2.13.1
+  origversion: 2.13.1-r0
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data (development files)
+  maintainers:
+    - maxcrees@me.com
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: jansson
+  visiblename: jansson
+  version: "2.12"
+  origversion: 2.12-1
+  status: outdated
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: jansson
+  visiblename: jansson
+  version: "2.7"
+  origversion: 2.7-3.3.amzn1
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: jansson
+  visiblename: jansson
+  version: "2.10"
+  origversion: 2.10-1.amzn2.0.2
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: jansson
+  visiblename: jansson
+  version: "2.10"
+  origversion: 2.10-1.amzn2
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: apertis_v2023
+  subrepo: v2023/target
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1+apertis1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  vulnerable: true
+- repo: centos_7
+  subrepo: os
+  srcname: jansson
+  visiblename: jansson
+  version: "2.10"
+  origversion: 2.10-1.el7
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_8
+  subrepo: BaseOS
+  srcname: jansson
+  visiblename: jansson
+  version: "2.11"
+  origversion: 2.11-3.el8
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: jansson
+  visiblename: jansson
+  version: "2.11"
+  origversion: 2.11-3.el8
+  status: legacy
+  summary: C library for encoding, decoding and manipulating JSON data
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: centos_stream_9
+  subrepo: BaseOS
+  srcname: jansson
+  binnames:
+    - jansson
+    - jansson-devel
+    - jansson-devel-doc
+    - jansson-debuginfo
+    - jansson-debugsource
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-4.el9
+  status: legacy
+  summary: C library for encoding, decoding and manipulating JSON data
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: conancenter
+  srcname: jansson
+  visiblename: jansson
+  version: 2.13.1
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: conancenter
+  srcname: jansson
+  visiblename: jansson
+  version: "2.12"
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: jansson
+  visiblename: jansson
+  version: "2.11"
+  origversion: 2.11-3.el8
+  status: legacy
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: fedora_40
+  subrepo: release
+  srcname: jansson
+  binnames:
+    - jansson
+    - jansson-devel
+    - jansson-devel-doc
+    - jansson-debuginfo
+    - jansson-debugsource
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-9.fc40
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_40
+  subrepo: release
+  srcname: mingw-jansson
+  binnames:
+    - mingw32-jansson
+    - mingw64-jansson
+  visiblename: mingw-jansson
+  version: "2.12"
+  origversion: 2.12-14.fc40
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
+  srcname: jansson
+  binnames:
+    - jansson
+    - jansson-devel
+    - jansson-devel-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-10.fc41
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: release
+  srcname: mingw-jansson
+  binnames:
+    - mingw32-jansson
+    - mingw64-jansson
+  visiblename: mingw-jansson
+  version: "2.12"
+  origversion: 2.12-15.fc41
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_41
+  subrepo: updates
+  srcname: mingw-jansson
+  binnames:
+    - mingw32-jansson
+    - mingw64-jansson
+  visiblename: mingw-jansson
+  version: "2.12"
+  origversion: 2.12-16.fc41
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_42
+  subrepo: release
+  srcname: mingw-jansson
+  binnames:
+    - mingw32-jansson
+    - mingw64-jansson
+  visiblename: mingw-jansson
+  version: "2.12"
+  origversion: 2.12-16.fc42
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_43
+  subrepo: release
+  srcname: mingw-jansson
+  binnames:
+    - mingw32-jansson
+    - mingw64-jansson
+  visiblename: mingw-jansson
+  version: "2.12"
+  origversion: 2.12-17.fc43
+  status: outdated
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: gobolinux
+  srcname: Jansson
+  visiblename: Jansson
+  version: 2.13.1
+  origversion: null
+  status: outdated
+  summary: Jansson is a C library for encoding, decoding and manipulating JSON data.
+  licenses:
+    - MIT License
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: jansson
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.oe1
+  status: outdated
+  summary: A C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: jansson
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.oe2003sp4
+  status: outdated
+  summary: A C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openkylin_1_0
+  subrepo: yangtze/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: "2.12"
+  origversion: 2.12-ok1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: libjansson
+  visiblename: libjansson
+  version: "2.9"
+  origversion: 2.9-1.24
+  status: legacy
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
+  categories:
+    - Development/Libraries/C and C++
+  vulnerable: true
+- repo: os4depot
+  binname: development/library/misc/libjansson.lha
+  visiblename: libjansson.lha
+  version: "2.7"
+  origversion: null
+  status: outdated
+  summary: Encode, decode and manipulate JSON data
+  categories:
+    - development/library/misc
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: jansson
+  binnames:
+    - libjansson-dev
+    - libjansson-doc
+    - libjansson4
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libdevel
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/universe
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+    - libjansson-dbg
+  visiblename: jansson
+  version: "2.5"
+  origversion: 2.5-2ubuntu0.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/libs
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+    - libjansson-dbg
+  visiblename: jansson
+  version: "2.5"
+  origversion: 2.5-2
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - universe/libs
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+    - libjansson-dbg
+  visiblename: jansson
+  version: "2.7"
+  origversion: 2.7-3ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+    - libjansson-dbg
+  visiblename: jansson
+  version: "2.7"
+  origversion: 2.7-3
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: "2.11"
+  origversion: 2.11-1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: "2.12"
+  origversion: 2.12-1build1
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.13.1
+  origversion: 2.13.1-1.1build3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - libs
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: jansson
   binnames:
     - libjansson4
@@ -7,10 +577,58 @@
     - libjansson-doc
   visiblename: jansson
   version: "2.14"
-  origversion: 2.14-2+apertis2
+  origversion: 2.14-2
   status: outdated
   maintainers:
     - ghedo@debian.org
+  categories:
+    - libs
+- repo: raspbian_testing
+  subrepo: main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.15.1
+  origversion: 2.15.1-1
+  status: newest
+  maintainers:
+    - florian@debian.org
+  categories:
+    - libs
+- repo: aur
+  srcname: lib32-jansson
+  binname: lib32-jansson
+  visiblename: lib32-jansson
+  version: 2.15.1
+  origversion: 2.15.1-2
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data (32-bit)
+  maintainers:
+    - christx@aur
+  licenses:
+    - MIT
+- repo: crux_38
+  subrepo: core
+  srcname: jansson
+  visiblename: jansson
+  version: 2.15.1
+  origversion: null
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data
+  maintainers:
+    - core-ports@crux.nu
+- repo: aerynos
+  srcname: jansson
+  visiblename: jansson
+  version: 2.15.1
+  origversion: null
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
 - repo: aixtoolbox
   srcname: jansson
   visiblename: jansson
@@ -22,15 +640,6 @@
     - MIT
   categories:
     - System Environment/Libraries
-- repo: aerynos
-  srcname: jansson
-  visiblename: jansson
-  version: 2.15.1
-  origversion: null
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
 - repo: aixtoolbox
   srcname: jansson
   visiblename: jansson
@@ -76,32 +685,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: alpine_3_17
-  subrepo: main
-  srcname: jansson
-  binname: jansson
-  visiblename: jansson
-  version: "2.14"
-  origversion: 2.14-r0
-  status: outdated
-  summary: lightweight JSON library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: main
-  srcname: jansson
-  binname: jansson-dev
-  visiblename: jansson-dev
-  version: "2.14"
-  origversion: 2.14-r0
-  status: outdated
-  summary: lightweight JSON library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: main
   srcname: jansson
@@ -245,16 +828,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: crux_38
-  subrepo: core
-  srcname: jansson
-  visiblename: jansson
-  version: 2.15.1
-  origversion: null
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data
-  maintainers:
-    - core-ports@crux.nu
 - repo: alpine_3_21
   subrepo: main
   srcname: jansson
@@ -496,17 +1069,19 @@
   status: outdated
   maintainers:
     - ghedo@debian.org
-- repo: manjaro_unstable
-  subrepo: core
+- repo: apertis_v2026
+  subrepo: v2026/target
   srcname: jansson
-  binname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
   visiblename: jansson
-  version: 2.15.1
-  origversion: 2.15.1-1
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
+  version: "2.14"
+  origversion: 2.14-2+apertis2
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: jansson
@@ -541,18 +1116,6 @@
   summary: C library for encoding, decoding and manipulating JSON data
   maintainers:
     - chocobo1@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: lib32-jansson
-  binname: lib32-jansson
-  visiblename: lib32-jansson
-  version: 2.15.1
-  origversion: 2.15.1-2
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data (32-bit)
-  maintainers:
-    - christx@aur
   licenses:
     - MIT
 - repo: artix
@@ -620,21 +1183,6 @@
     - MIT AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
-- repo: raspbian_stable
-  subrepo: main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.14"
-  origversion: 2.14-2
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
 - repo: centos_stream_10
   subrepo: BaseOS
   srcname: jansson
@@ -734,13 +1282,6 @@
   summary: C library for encoding, decoding and manipulating JSON data.
   maintainers:
     - compat-32-ports@crux.nu
-- repo: conancenter
-  srcname: jansson
-  visiblename: jansson
-  version: 2.13.1
-  origversion: null
-  status: legacy
-  vulnerable: true
 - repo: crux_38
   subrepo: compat-32
   srcname: jansson-32
@@ -779,21 +1320,6 @@
     - MIT AND LicenseRef-Jansson-Public-Domain
   categories:
     - Devel
-- repo: raspbian_testing
-  subrepo: main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.15.1
-  origversion: 2.15.1-1
-  status: newest
-  maintainers:
-    - florian@debian.org
-  categories:
-    - libs
 - repo: cygwin
   srcname: jansson
   binname: libjansson-doc
@@ -835,6 +1361,21 @@
   status: outdated
   maintainers:
     - ghedo@debian.org
+  categories:
+    - libs
+- repo: ubuntu_26_10
+  subrepo: stonking/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: 2.15.1
+  origversion: 2.15.1-1
+  status: newest
+  maintainers:
+    - florian@debian.org
   categories:
     - libs
 - repo: debian_13
@@ -1081,6 +1622,19 @@
     - MIT AND LicenseRef-Fedora-Public-Domain
   categories:
     - Unspecified
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: jansson
+  binname: jansson
+  visiblename: jansson
+  version: 2.15.1
+  origversion: 2.15.1-1
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data (runtime)
+  licenses:
+    - spdx:MIT
+  categories:
+    - libraries
 - repo: fedora_rawhide
   subrepo: development
   srcname: mingw-jansson
@@ -1217,6 +1771,17 @@
     - MIT
   categories:
     - dev-libs
+- repo: parabola
+  subrepo: core
+  srcname: jansson
+  binname: jansson
+  visiblename: jansson
+  version: 2.15.1
+  origversion: 2.15.1-1
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
 - repo: liguros_stable
   srcname: dev-libs/jansson
   visiblename: dev-libs/jansson
@@ -1326,6 +1891,17 @@
   summary: C library for encoding, decoding and manipulating JSON data
   licenses:
     - MIT
+- repo: manjaro_unstable
+  subrepo: core
+  srcname: jansson
+  binname: jansson
+  visiblename: jansson
+  version: 2.15.1
+  origversion: 2.15.1-1
+  status: newest
+  summary: C library for encoding, decoding and manipulating JSON data
+  licenses:
+    - MIT
 - repo: msys2_clang64
   srcname: mingw-w64-jansson
   binname: mingw-w64-clang-x86_64-jansson
@@ -1357,19 +1933,6 @@
   summary: C library for encoding, decoding and manipulating JSON data (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: jansson
-  binname: jansson
-  visiblename: jansson
-  version: 2.15.1
-  origversion: 2.15.1-1
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data (runtime)
-  licenses:
-    - spdx:MIT
-  categories:
-    - libraries
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: jansson
@@ -1505,6 +2068,21 @@
     - MIT
   categories:
     - Unspecified
+- repo: parrot
+  subrepo: parrot/main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: "2.14"
+  origversion: 2.14-2
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
 - repo: openeuler_22_03_lts_sp4
   srcname: jansson
   binnames:
@@ -1874,47 +2452,6 @@
     - fallback-mnt-openwrt@repology
   categories:
     - libs
-- repo: parabola
-  subrepo: core
-  srcname: jansson
-  binname: jansson
-  visiblename: jansson
-  version: 2.15.1
-  origversion: 2.15.1-1
-  status: newest
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-- repo: parrot
-  subrepo: parrot/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.14"
-  origversion: 2.14-2
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.14"
-  origversion: 2.14-2
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
 - repo: pisi_main
   subrepo: main
   srcname: multimedia/misc/jansson
@@ -1974,9 +2511,9 @@
 - repo: ptxdist
   srcname: jansson
   visiblename: jansson
-  version: 2.14.1
+  version: 2.15.1
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - MIT AND dtoa
 - repo: pureos_landing
@@ -1995,6 +2532,21 @@
   categories:
     - libdevel
 - repo: raspbian_oldstable
+  subrepo: main
+  srcname: jansson
+  binnames:
+    - libjansson4
+    - libjansson-dev
+    - libjansson-doc
+  visiblename: jansson
+  version: "2.14"
+  origversion: 2.14-2
+  status: outdated
+  maintainers:
+    - ghedo@debian.org
+  categories:
+    - libs
+- repo: raspbian_stable
   subrepo: main
   srcname: jansson
   binnames:
@@ -2092,10 +2644,10 @@
 - repo: side
   srcname: runtime/_base_/jansson
   visiblename: jansson
-  version: 2.14.1
+  version: 2.15.1
   origversion: null
-  status: outdated
-  summary: Jansson is a C library for encoding, decoding and manipulating JSON data.
+  status: newest
+  summary: A C library for encoding, decoding and manipulating JSON data.
   maintainers:
     - uglyside@yandex.ru
   licenses:
@@ -2366,21 +2918,6 @@
     - ubuntu-devel-discuss@lists.ubuntu.com
   categories:
     - libs
-- repo: ubuntu_26_10
-  subrepo: stonking/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.15.1
-  origversion: 2.15.1-1
-  status: newest
-  maintainers:
-    - florian@debian.org
-  categories:
-    - libs
 - repo: ubuntu_27_04
   subrepo: tenacious/main
   srcname: jansson
@@ -2408,9 +2945,9 @@
   srcname: jansson
   binname: jansson
   visiblename: jansson
-  version: 2.15.0
-  origversion: 2.15.0_1
-  status: outdated
+  version: 2.15.1
+  origversion: 2.15.1_1
+  status: newest
   summary: Library for encoding, decoding and manipulating JSON data
   maintainers:
     - josegpt27@gmail.com
@@ -2421,9 +2958,9 @@
   srcname: jansson
   binname: jansson-devel
   visiblename: jansson-devel
-  version: 2.15.0
-  origversion: 2.15.0_1
-  status: outdated
+  version: 2.15.1
+  origversion: 2.15.1_1
+  status: newest
   summary: Library for encoding, decoding and manipulating JSON data - development files
   maintainers:
     - josegpt27@gmail.com
@@ -2484,601 +3021,3 @@
   summary: C library for encoding, decoding and manipulating JSON data
   licenses:
     - MIT
-- repo: adelie_current
-  subrepo: user
-  srcname: jansson
-  binname: jansson
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-r0
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  maintainers:
-    - maxcrees@me.com
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: jansson
-  binname: jansson-dbg
-  visiblename: jansson-dbg
-  version: 2.13.1
-  origversion: 2.13.1-r0
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data (debug symbols)
-  maintainers:
-    - maxcrees@me.com
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: adelie_current
-  subrepo: user
-  srcname: jansson
-  binname: jansson-dev
-  visiblename: jansson-dev
-  version: 2.13.1
-  origversion: 2.13.1-r0
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data (development files)
-  maintainers:
-    - maxcrees@me.com
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: aix_osp
-  srcname: jansson
-  visiblename: jansson
-  version: "2.12"
-  origversion: 2.12-1
-  status: outdated
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: jansson
-  visiblename: jansson
-  version: "2.7"
-  origversion: 2.7-3.3.amzn1
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: jansson
-  visiblename: jansson
-  version: "2.10"
-  origversion: 2.10-1.amzn2.0.2
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: jansson
-  visiblename: jansson
-  version: "2.10"
-  origversion: 2.10-1.amzn2
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: apertis_v2023
-  subrepo: v2023/target
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1+apertis1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  vulnerable: true
-- repo: centos_7
-  subrepo: os
-  srcname: jansson
-  visiblename: jansson
-  version: "2.10"
-  origversion: 2.10-1.el7
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_8
-  subrepo: BaseOS
-  srcname: jansson
-  visiblename: jansson
-  version: "2.11"
-  origversion: 2.11-3.el8
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: jansson
-  visiblename: jansson
-  version: "2.11"
-  origversion: 2.11-3.el8
-  status: legacy
-  summary: C library for encoding, decoding and manipulating JSON data
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: centos_stream_9
-  subrepo: BaseOS
-  srcname: jansson
-  binnames:
-    - jansson
-    - jansson-devel
-    - jansson-devel-doc
-    - jansson-debuginfo
-    - jansson-debugsource
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-4.el9
-  status: legacy
-  summary: C library for encoding, decoding and manipulating JSON data
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: conancenter
-  srcname: jansson
-  visiblename: jansson
-  version: "2.12"
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: jansson
-  visiblename: jansson
-  version: "2.11"
-  origversion: 2.11-3.el8
-  status: legacy
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: jansson
-  binnames:
-    - jansson
-    - jansson-devel
-    - jansson-devel-doc
-    - jansson-debuginfo
-    - jansson-debugsource
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-7.fc39
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-12.fc39
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
-  subrepo: release
-  srcname: jansson
-  binnames:
-    - jansson
-    - jansson-devel
-    - jansson-devel-doc
-    - jansson-debuginfo
-    - jansson-debugsource
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-9.fc40
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
-  subrepo: release
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-14.fc40
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: release
-  srcname: jansson
-  binnames:
-    - jansson
-    - jansson-devel
-    - jansson-devel-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-10.fc41
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: release
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-15.fc41
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_41
-  subrepo: updates
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-16.fc41
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_42
-  subrepo: release
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-16.fc42
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_43
-  subrepo: release
-  srcname: mingw-jansson
-  binnames:
-    - mingw32-jansson
-    - mingw64-jansson
-  visiblename: mingw-jansson
-  version: "2.12"
-  origversion: 2.12-17.fc43
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: gobolinux
-  srcname: Jansson
-  visiblename: Jansson
-  version: 2.13.1
-  origversion: null
-  status: outdated
-  summary: Jansson is a C library for encoding, decoding and manipulating JSON data.
-  licenses:
-    - MIT License
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: jansson
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.oe1
-  status: outdated
-  summary: A C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: jansson
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.oe2003sp4
-  status: outdated
-  summary: A C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openkylin_1_0
-  subrepo: yangtze/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.12"
-  origversion: 2.12-ok1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: libjansson
-  visiblename: libjansson
-  version: "2.9"
-  origversion: 2.9-1.24
-  status: legacy
-  summary: C library for encoding, decoding and manipulating JSON data
-  licenses:
-    - MIT
-  categories:
-    - Development/Libraries/C and C++
-  vulnerable: true
-- repo: os4depot
-  binname: development/library/misc/libjansson.lha
-  visiblename: libjansson.lha
-  version: "2.7"
-  origversion: null
-  status: outdated
-  summary: Encode, decode and manipulate JSON data
-  categories:
-    - development/library/misc
-  vulnerable: true
-- repo: pardus_21
-  subrepo: main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: pclinuxos
-  srcname: jansson
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1pclos2021
-  status: outdated
-  summary: C library for encoding, decoding and manipulating JSON data
-  categories:
-    - System/Libraries
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: jansson
-  binnames:
-    - libjansson-dev
-    - libjansson-doc
-    - libjansson4
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libdevel
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty-updates/universe
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-    - libjansson-dbg
-  visiblename: jansson
-  version: "2.5"
-  origversion: 2.5-2ubuntu0.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/libs
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-    - libjansson-dbg
-  visiblename: jansson
-  version: "2.5"
-  origversion: 2.5-2
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - universe/libs
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-    - libjansson-dbg
-  visiblename: jansson
-  version: "2.7"
-  origversion: 2.7-3
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial-updates/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-    - libjansson-dbg
-  visiblename: jansson
-  version: "2.7"
-  origversion: 2.7-3ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.11"
-  origversion: 2.11-1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: "2.12"
-  origversion: 2.12-1build1
-  status: outdated
-  maintainers:
-    - ghedo@debian.org
-  categories:
-    - libs
-  vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/main
-  srcname: jansson
-  binnames:
-    - libjansson4
-    - libjansson-dev
-    - libjansson-doc
-  visiblename: jansson
-  version: 2.13.1
-  origversion: 2.13.1-1.1build3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - libs
-  vulnerable: true
