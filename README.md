@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 186 · **Open PRs**: 65 · **Closed issues**: 336 · **Open issues**: 82 · **Commits**: 1155
+- **Releases**: 34 · **Merged PRs**: 186 · **Open PRs**: 66 · **Closed issues**: 336 · **Open issues**: 82 · **Commits**: 1155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 4 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 3 | 10 | 1 | 1 | 0 |
-| 90d | 2026-09-11 | 0 | 3 | 14 | 2 | 2 | 0 |
-| last180d | 2026-06-13 | 1 | 7 | 19 | 4 | 6 | 0 |
-| 360d | 2025-12-15 | 2 | 14 | 23 | 8 | 7 | 0 |
-| last720d | 2024-12-20 | 3 | 23 | 23 | 11 | 10 | 0 |
+| 30d | 2026-11-11 | 0 | 2 | 5 | 0 | 1 | 11 |
+| last60d | 2026-10-12 | 0 | 3 | 10 | 1 | 1 | 12 |
+| 90d | 2026-09-12 | 0 | 3 | 14 | 2 | 2 | 12 |
+| last180d | 2026-06-14 | 1 | 7 | 20 | 3 | 6 | 18 |
+| 360d | 2025-12-16 | 2 | 14 | 24 | 8 | 7 | 32 |
+| last720d | 2024-12-21 | 3 | 23 | 24 | 11 | 10 | 78 |
 
 ## Release assets
 
@@ -74,6 +74,25 @@ Lowest-scoring checks:
 | [jansson-2.15.1.tar.gz](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz) | 609.3 KiB | `native/unknown` |
 | [jansson-2.15.1.tar.gz.asc](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz.asc) | 870 B | `other` |
 
+## Distribution status
+
+Reported by **232** distros on [repology.org](https://repology.org/project/jansson). **74** are ✅ on the latest upstream release, **142** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.15.1` | ✅ latest |
+| Debian 14 | `2.15.1` | ✅ latest |
+| Debian 13 | `2.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.14` | ⚠️ outdated |
+| Arch | `2.15.1` | ✅ latest |
+| Homebrew | `2.15.1` | ✅ latest |
+| Fedora rawhide | `2.14` | ⚠️ outdated |
+| Nix unstable | `2.15.1` | ✅ latest |
+| Void | `2.15.1` | ✅ latest |
+| Alpine edge | `2.15.1` | ✅ latest |
+| openSUSE Tumbleweed | `2.15.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jansson` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +102,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:48:30Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:57:50Z._
