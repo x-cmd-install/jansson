@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,385 · **Forks**: 872 · **Open issues**: 418 · **Contributors**: 91
+- **Stars**: 3,385 · **Forks**: 873 · **Open issues**: 418 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 186 · **Open PRs**: 66 · **Closed issues**: 336 · **Open issues**: 82 · **Commits**: 1155
+- **Releases**: 34 · **Merged PRs**: 186 · **Open PRs**: 68 · **Closed issues**: 336 · **Open issues**: 82 · **Commits**: 1155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 2 | 5 | 0 | 1 | 11 |
-| last60d | 2026-10-13 | 0 | 3 | 10 | 1 | 1 | 12 |
-| 90d | 2026-09-13 | 0 | 3 | 14 | 2 | 2 | 12 |
-| last180d | 2026-06-15 | 1 | 7 | 20 | 3 | 6 | 18 |
-| 360d | 2025-12-17 | 2 | 14 | 24 | 8 | 7 | 32 |
-| last720d | 2024-12-22 | 3 | 23 | 24 | 11 | 10 | 78 |
+| 30d | 2026-11-13 | 0 | 2 | 7 | 0 | 1 | 8 |
+| last60d | 2026-10-14 | 0 | 3 | 12 | 1 | 1 | 12 |
+| 90d | 2026-09-14 | 0 | 3 | 16 | 1 | 1 | 12 |
+| last180d | 2026-06-16 | 1 | 7 | 22 | 3 | 6 | 18 |
+| 360d | 2025-12-18 | 2 | 14 | 26 | 8 | 7 | 32 |
+| last720d | 2024-12-23 | 3 | 23 | 26 | 11 | 10 | 78 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:45:54Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:17:21Z._
