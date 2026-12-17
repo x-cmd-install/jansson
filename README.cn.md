@@ -14,14 +14,14 @@ x install jansson
 
 ## 代码洞察
 
-合计: **18,406** 行代码（覆盖前 5 种语言、共 **72** 个文件）。
+合计: **18,564** 行代码（覆盖前 5 种语言、共 **73** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 13,800 | 1,067 | 2,246 | 36 |
-| ReStructuredText | 2,141 | 0 | 922 | 10 |
+| C | 13,912 | 1,077 | 2,282 | 36 |
+| ReStructuredText | 2,164 | 0 | 926 | 10 |
 | CHeader | 770 | 361 | 176 | 9 |
-| CMake | 671 | 455 | 184 | 6 |
+| CMake | 695 | 456 | 188 | 7 |
 | Sh | 327 | 71 | 87 | 11 |
 
 ## OpenSSF Scorecard 评分
@@ -43,27 +43,27 @@ x install jansson
 ## 发布
 
 - **最新版本**: `v2.15.1` (2026-07-01)
-- **最近提交**: 2026-11-26
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 3,386 · **Fork**: 876 · **开放 issue**: 420 · **贡献者**: 91
+- **Star**: 3,386 · **Fork**: 877 · **开放 issue**: 420 · **贡献者**: 96
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 186 · **开放 PR**: 73 · **已关闭 issue**: 337 · **开放 issue**: 83 · **提交数**: 1155
+- **发布数**: 34 · **已合并 PR**: 193 · **开放 PR**: 64 · **已关闭 issue**: 344 · **开放 issue**: 76 · **提交数**: 1170
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 2 | 12 | 0 | 1 | 8 |
-| last60d | 2026-10-17 | 0 | 3 | 16 | 1 | 2 | 12 |
-| 90d | 2026-09-17 | 0 | 3 | 21 | 1 | 2 | 12 |
-| last180d | 2026-06-19 | 1 | 7 | 27 | 3 | 7 | 18 |
-| 360d | 2025-12-21 | 2 | 14 | 31 | 8 | 8 | 32 |
-| last720d | 2024-12-26 | 3 | 23 | 31 | 11 | 11 | 78 |
+| 30d | 2026-11-17 | 0 | 6 | 10 | 1 | 0 | 13 |
+| last60d | 2026-10-18 | 0 | 8 | 12 | 2 | 1 | 18 |
+| 90d | 2026-09-18 | 0 | 9 | 17 | 2 | 1 | 19 |
+| last180d | 2026-06-20 | 1 | 14 | 22 | 5 | 5 | 26 |
+| 360d | 2025-12-22 | 2 | 21 | 26 | 11 | 5 | 40 |
+| last720d | 2024-12-27 | 3 | 30 | 26 | 15 | 6 | 93 |
 
 ## Release 资产
 
@@ -74,6 +74,25 @@ x install jansson
 | [jansson-2.15.1.tar.gz](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz) | 609.3 KiB | `native/unknown` |
 | [jansson-2.15.1.tar.gz.asc](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz.asc) | 870 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jansson) 上共有 **232** 个发行版报告此项目。**74** 个 ✅ 已是最新上游版本，**142** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.15.1` | ✅ latest |
+| Debian 14 | `2.15.1` | ✅ latest |
+| Debian 13 | `2.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.14` | ⚠️ outdated |
+| Arch | `2.15.1` | ✅ latest |
+| Homebrew | `2.15.1` | ✅ latest |
+| Fedora rawhide | `2.14` | ⚠️ outdated |
+| Nix unstable | `2.15.1` | ✅ latest |
+| Void | `2.15.1` | ✅ latest |
+| Alpine edge | `2.15.1` | ✅ latest |
+| openSUSE Tumbleweed | `2.15.1` | ✅ latest |
+
 ## 改进这些数据
 
 jansson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jansson` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +102,4 @@ jansson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:42:59Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T05:56:46Z._
