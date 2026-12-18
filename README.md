@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,386 · **Forks**: 877 · **Open issues**: 420 · **Contributors**: 96
+- **Stars**: 3,387 · **Forks**: 877 · **Open issues**: 420 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 6 | 10 | 1 | 0 | 13 |
-| last60d | 2026-10-18 | 0 | 8 | 12 | 2 | 1 | 18 |
-| 90d | 2026-09-18 | 0 | 9 | 17 | 2 | 1 | 19 |
-| last180d | 2026-06-20 | 1 | 14 | 22 | 5 | 5 | 26 |
-| 360d | 2025-12-22 | 2 | 21 | 26 | 11 | 5 | 40 |
-| last720d | 2024-12-27 | 3 | 30 | 26 | 15 | 6 | 93 |
+| 30d | 2026-11-18 | 0 | 5 | 10 | 1 | 0 | 13 |
+| last60d | 2026-10-19 | 0 | 8 | 12 | 2 | 1 | 18 |
+| 90d | 2026-09-19 | 0 | 9 | 17 | 2 | 1 | 19 |
+| last180d | 2026-06-21 | 1 | 14 | 22 | 5 | 5 | 26 |
+| 360d | 2025-12-23 | 2 | 21 | 26 | 11 | 5 | 40 |
+| last720d | 2024-12-28 | 3 | 30 | 26 | 15 | 6 | 93 |
 
 ## Release assets
 
@@ -76,7 +76,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **232** distros on [repology.org](https://repology.org/project/jansson). **74** are ✅ on the latest upstream release, **142** are ⚠️ on an older version.
+Reported by **233** distros on [repology.org](https://repology.org/project/jansson). **75** are ✅ on the latest upstream release, **141** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -102,4 +102,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:56:45Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:09:09Z._
