@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 193 · **Open PRs**: 64 · **Closed issues**: 344 · **Open issues**: 76 · **Commits**: 1170
+- **Releases**: 34 · **Merged PRs**: 193 · **Open PRs**: 65 · **Closed issues**: 344 · **Open issues**: 76 · **Commits**: 1170
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 5 | 10 | 1 | 0 | 13 |
-| last60d | 2026-10-19 | 0 | 8 | 12 | 2 | 1 | 18 |
-| 90d | 2026-09-19 | 0 | 9 | 17 | 2 | 1 | 19 |
-| last180d | 2026-06-21 | 1 | 14 | 22 | 5 | 5 | 26 |
-| 360d | 2025-12-23 | 2 | 21 | 26 | 11 | 5 | 40 |
-| last720d | 2024-12-28 | 3 | 30 | 26 | 15 | 6 | 93 |
+| 30d | 2026-11-19 | 0 | 5 | 11 | 1 | 0 | 13 |
+| last60d | 2026-10-20 | 0 | 8 | 13 | 2 | 1 | 18 |
+| 90d | 2026-09-20 | 0 | 9 | 18 | 2 | 1 | 19 |
+| last180d | 2026-06-22 | 1 | 14 | 23 | 5 | 5 | 26 |
+| 360d | 2025-12-24 | 2 | 21 | 27 | 11 | 5 | 40 |
+| last720d | 2024-12-29 | 3 | 30 | 27 | 15 | 6 | 93 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:09:09Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:40Z._
