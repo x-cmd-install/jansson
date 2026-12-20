@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 5 | 11 | 1 | 0 | 13 |
-| last60d | 2026-10-20 | 0 | 8 | 13 | 2 | 1 | 18 |
-| 90d | 2026-09-20 | 0 | 9 | 18 | 2 | 1 | 19 |
-| last180d | 2026-06-22 | 1 | 14 | 23 | 5 | 5 | 26 |
-| 360d | 2025-12-24 | 2 | 21 | 27 | 11 | 5 | 40 |
-| last720d | 2024-12-29 | 3 | 30 | 27 | 15 | 6 | 93 |
+| 30d | 2026-11-20 | 0 | 5 | 11 | 1 | 0 | 5 |
+| last60d | 2026-10-21 | 0 | 8 | 13 | 1 | 1 | 18 |
+| 90d | 2026-09-21 | 0 | 9 | 18 | 2 | 1 | 19 |
+| last180d | 2026-06-23 | 1 | 14 | 23 | 5 | 5 | 24 |
+| 360d | 2025-12-25 | 2 | 21 | 27 | 11 | 5 | 40 |
+| last720d | 2024-12-30 | 3 | 30 | 27 | 15 | 6 | 93 |
 
 ## Release assets
 
@@ -74,25 +74,6 @@ Lowest-scoring checks:
 | [jansson-2.15.1.tar.gz](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz) | 609.3 KiB | `native/unknown` |
 | [jansson-2.15.1.tar.gz.asc](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz.asc) | 870 B | `other` |
 
-## Distribution status
-
-Reported by **233** distros on [repology.org](https://repology.org/project/jansson). **75** are ✅ on the latest upstream release, **141** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.15.1` | ✅ latest |
-| Debian 14 | `2.15.1` | ✅ latest |
-| Debian 13 | `2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.14` | ⚠️ outdated |
-| Arch | `2.15.1` | ✅ latest |
-| Homebrew | `2.15.1` | ✅ latest |
-| Fedora rawhide | `2.14` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ✅ latest |
-| Void | `2.15.1` | ✅ latest |
-| Alpine edge | `2.15.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.15.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jansson` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +83,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:40Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:48Z._
