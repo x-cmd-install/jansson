@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 4 | 15 | 1 | 0 | 5 |
-| last60d | 2026-10-27 | 0 | 8 | 16 | 1 | 1 | 18 |
-| 90d | 2026-09-27 | 0 | 9 | 22 | 2 | 1 | 19 |
-| last180d | 2026-06-29 | 1 | 12 | 27 | 5 | 5 | 24 |
-| 360d | 2025-12-31 | 2 | 21 | 31 | 11 | 5 | 40 |
-| last720d | 2025-01-05 | 3 | 30 | 31 | 15 | 6 | 93 |
+| 30d | 2026-11-27 | 0 | 4 | 15 | 1 | 0 | 4 |
+| last60d | 2026-10-28 | 0 | 8 | 16 | 1 | 1 | 16 |
+| 90d | 2026-09-28 | 0 | 9 | 22 | 2 | 1 | 19 |
+| last180d | 2026-06-30 | 1 | 12 | 27 | 5 | 5 | 22 |
+| 360d | 2026-01-01 | 2 | 21 | 31 | 11 | 5 | 40 |
+| last720d | 2025-01-06 | 3 | 30 | 31 | 15 | 6 | 93 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:44Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:33:55Z._
