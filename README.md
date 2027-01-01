@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## Source
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 5 | 17 | 1 | 0 | 6 |
-| last60d | 2026-11-01 | 0 | 9 | 18 | 1 | 1 | 18 |
-| 90d | 2026-10-02 | 0 | 10 | 23 | 2 | 1 | 21 |
-| last180d | 2026-07-04 | 0 | 12 | 29 | 5 | 5 | 24 |
-| 360d | 2026-01-05 | 2 | 22 | 33 | 11 | 5 | 42 |
-| last720d | 2025-01-10 | 3 | 31 | 33 | 15 | 6 | 96 |
+| 30d | 2026-12-02 | 0 | 4 | 15 | 1 | 0 | 6 |
+| last60d | 2026-11-02 | 0 | 7 | 17 | 1 | 1 | 18 |
+| 90d | 2026-10-03 | 0 | 10 | 23 | 2 | 1 | 21 |
+| last180d | 2026-07-05 | 0 | 12 | 29 | 5 | 5 | 24 |
+| 360d | 2026-01-06 | 2 | 22 | 33 | 11 | 5 | 42 |
+| last720d | 2025-01-11 | 3 | 31 | 33 | 15 | 6 | 96 |
 
 ## Release assets
 
@@ -74,25 +74,6 @@ Lowest-scoring checks:
 | [jansson-2.15.1.tar.gz](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz) | 609.3 KiB | `native/unknown` |
 | [jansson-2.15.1.tar.gz.asc](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz.asc) | 870 B | `other` |
 
-## Distribution status
-
-Reported by **233** distros on [repology.org](https://repology.org/project/jansson). **77** are ✅ on the latest upstream release, **138** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.15.1` | ✅ latest |
-| Debian 14 | `2.15.1` | ✅ latest |
-| Debian 13 | `2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.14` | ⚠️ outdated |
-| Arch | `2.15.1` | ✅ latest |
-| Homebrew | `2.15.1` | ✅ latest |
-| Fedora rawhide | `2.14` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ✅ latest |
-| Void | `2.15.1` | ✅ latest |
-| Alpine edge | `2.15.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.15.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jansson` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +83,4 @@ Install metadata for jansson lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:39Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:41:50Z._

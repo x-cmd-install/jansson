@@ -32,7 +32,7 @@ x install jansson
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## 源代码
 
@@ -58,12 +58,12 @@ x install jansson
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 5 | 17 | 1 | 0 | 6 |
-| last60d | 2026-11-01 | 0 | 9 | 18 | 1 | 1 | 18 |
-| 90d | 2026-10-02 | 0 | 10 | 23 | 2 | 1 | 21 |
-| last180d | 2026-07-04 | 0 | 12 | 29 | 5 | 5 | 24 |
-| 360d | 2026-01-05 | 2 | 22 | 33 | 11 | 5 | 42 |
-| last720d | 2025-01-10 | 3 | 31 | 33 | 15 | 6 | 96 |
+| 30d | 2026-12-02 | 0 | 4 | 15 | 1 | 0 | 6 |
+| last60d | 2026-11-02 | 0 | 7 | 17 | 1 | 1 | 18 |
+| 90d | 2026-10-03 | 0 | 10 | 23 | 2 | 1 | 21 |
+| last180d | 2026-07-05 | 0 | 12 | 29 | 5 | 5 | 24 |
+| 360d | 2026-01-06 | 2 | 22 | 33 | 11 | 5 | 42 |
+| last720d | 2025-01-11 | 3 | 31 | 33 | 15 | 6 | 96 |
 
 ## Release 资产
 
@@ -74,25 +74,6 @@ x install jansson
 | [jansson-2.15.1.tar.gz](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz) | 609.3 KiB | `native/unknown` |
 | [jansson-2.15.1.tar.gz.asc](https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz.asc) | 870 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/jansson) 上共有 **233** 个发行版报告此项目。**77** 个 ✅ 已是最新上游版本，**138** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.15.1` | ✅ latest |
-| Debian 14 | `2.15.1` | ✅ latest |
-| Debian 13 | `2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.14` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.14` | ⚠️ outdated |
-| Arch | `2.15.1` | ✅ latest |
-| Homebrew | `2.15.1` | ✅ latest |
-| Fedora rawhide | `2.14` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ✅ latest |
-| Void | `2.15.1` | ✅ latest |
-| Alpine edge | `2.15.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.15.1` | ✅ latest |
-
 ## 改进这些数据
 
 jansson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jansson` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +83,4 @@ jansson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:16:40Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:41:51Z._
